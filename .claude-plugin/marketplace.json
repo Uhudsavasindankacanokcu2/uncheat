@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "uncheat",
+  "description": "Anti-reward-hacking diff detector, atomic red-to-green test prover, and diff-scoped micro-mutation gate.",
+  "owner": {
+    "name": "Berkan Sal",
+    "url": "https://github.com/Uhudsavasindankacanokcu2"
+  },
+  "plugins": [
+    {
+      "name": "uncheat",
+      "description": "Anti-reward-hacking diff detector, atomic red-to-green test prover, and diff-scoped micro-mutation gate.",
+      "source": "./",
+      "category": "development"
+    }
+  ]
+}

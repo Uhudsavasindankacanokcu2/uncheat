@@ -40,6 +40,12 @@ flowchart LR
 
 ## Install
 
+Claude Code Marketplace:
+
+```sh
+claude plugin install uncheat --marketplace Uhudsavasindankacanokcu2/uncheat
+```
+
 Homebrew:
 
 ```sh

@@ -1,0 +1,6 @@
+{
+  "name": "uncheat",
+  "version": "1.0.0",
+  "description": "Zero-dependency anti-reward-hacking detector, atomic red-to-green test prover, diff-scoped micro-mutation engine, and AI coding agent Stop-hook gate in Rust.",
+  "logo": "assets/logo.svg"
+}

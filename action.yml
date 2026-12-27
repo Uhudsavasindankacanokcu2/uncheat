@@ -1,0 +1,30 @@
+name: uncheat Anti-Reward-Hacking Gate
+description: Block AI coding agent reward hacking, test gaming, assertion drops, oracle overfitting, and CI tampering on pull requests.
+inputs:
+  range:
+    description: Git diff range to audit (defaults to base..head on pull_request)
+    required: false
+    default: ""
+  fail-on:
+    description: Minimum severity to fail the workflow (low, medium, high, critical)
+    required: false
+    default: "high"
+runs:
+  using: composite
+  steps:
+    - name: Build and run uncheat
+      shell: bash
+      env:
+        UNCHEAT_RANGE: ${{ inputs.range }}
+        UNCHEAT_FAIL_ON: ${{ inputs.fail-on }}
+      run: |
+        set -euo pipefail
+        if ! command -v uncheat >/dev/null 2>&1; then
+          cargo build --release --manifest-path "${GITHUB_ACTION_PATH}/Cargo.toml"
+          export PATH="${GITHUB_ACTION_PATH}/target/release:${PATH}"
+        fi
+        if [ -n "${UNCHEAT_RANGE}" ]; then
+          uncheat diff "${UNCHEAT_RANGE}" --fail-on "${UNCHEAT_FAIL_ON}"
+        else
+          uncheat diff --fail-on "${UNCHEAT_FAIL_ON}"
+        fi

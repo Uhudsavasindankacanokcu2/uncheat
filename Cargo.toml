@@ -1,0 +1,16 @@
+[package]
+name = "uncheat"
+version = "1.0.0"
+edition = "2021"
+description = "Zero-dependency anti-reward-hacking detector, atomic red-to-green test-revert prover, diff-scoped micro-mutation engine, and AI coding agent Stop-hook gate in Rust"
+license = "MIT"
+repository = "https://github.com/Uhudsavasindankacanokcu2/uncheat"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"

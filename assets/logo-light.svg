@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 96" fill="none">
+  <rect width="440" height="96" rx="14" fill="#f8f7f3" stroke="#d9d6cc"/>
+  <g transform="translate(22,16) scale(0.5)">
+    <path d="M64 14L108 32V62C108 88 88 106 64 116C40 106 20 88 20 62V32L64 14Z" stroke="#059669" stroke-width="6.5" fill="#ecfdf5" stroke-linejoin="round"/>
+    <path d="M44 64L58 78L86 48" stroke="#059669" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="102" y="48" fill="#111110" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="30" font-weight="700" letter-spacing="-0.5">uncheat</text>
+  <text x="103" y="72" fill="#57534e" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12.5">Anti-reward-hacking, Red-to-Green &amp; diff-mutation gate</text>
+</svg>

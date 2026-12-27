@@ -1,0 +1,11 @@
+{
+  "name": "uncheat",
+  "version": "1.0.0",
+  "description": "Anti-reward-hacking diff detector, atomic red-to-green test prover, and diff-scoped micro-mutation gate.",
+  "mcpServers": {
+    "uncheat": {
+      "command": "uncheat",
+      "args": ["mcp"]
+    }
+  }
+}
